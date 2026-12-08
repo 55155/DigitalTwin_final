@@ -50,10 +50,12 @@ if ($Target -in "baek", "all") {
     Push-Location "$root/kim_cross"
     # 상자 밀기 α (경사 0°·10°): 놓는 상태 보정 → 물체만 미끄럼 분포 → 시험 15회 × 2
     python baek_slide.py calib --workers $Workers
+    python baek_slide.py calib --extend --workers $Workers           # 놓는 위치를 넓혀 보정 추가 (원래 결과와 같은 64회)
     python baek_slide.py library
     python baek_slide.py test --workers $Workers
     # 원기둥 β: 놓는 상태 보정 → 물체만 낙하 분포 → 시험 15회
     python baek_drop.py calib --workers $Workers
+    python baek_drop.py calib --extend --workers $Workers            # 먼 놓는 위치 보정 추가 (원래 결과와 같은 48회)
     python baek_drop.py library --drops 100
     python baek_drop.py test --workers $Workers
     foreach ($t in "baek_slide", "baek_drop") {

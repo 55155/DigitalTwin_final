@@ -75,8 +75,8 @@ cd ../..; python kim_env_ours.py all --workers 8                         # (약 
 # 4) 백승렬 환경 → results/baek_slide/test.json, results/baek_drop/test.json
 #    백승렬 원본 프로젝트(DigitalTwin_ABC_CEM)를 kim_cross/external/baek_abc_cem 에 복사 (한글 경로면 MuJoCo 가 메시를 못 읽음)
 #    25 µs 물리라 오래 걸린다 (수 시간)
-python baek_slide.py calib --workers 8; python baek_slide.py library; python baek_slide.py test --workers 8
-python baek_drop.py calib --workers 8; python baek_drop.py library --drops 100; python baek_drop.py test --workers 8
+python baek_slide.py calib --workers 8; python baek_slide.py calib --extend --workers 8; python baek_slide.py library; python baek_slide.py test --workers 8
+python baek_drop.py calib --workers 8; python baek_drop.py calib --extend --workers 8; python baek_drop.py library --drops 100; python baek_drop.py test --workers 8
 ```
 
 위 2~4단계는 스크립트 하나로도 돌릴 수 있다 (팀원 원본 코드를 external/ 에 복사한 뒤):
