@@ -1,0 +1,33 @@
+{
+ "_note": "방성진 Task 1 (12-08 재촬영). 블록 50x50x30 mm PLA 89.6 g, 공 지름 50 mm PLA 78.2 g (속 찬 공으로 둠). 블록 μ = mu_floor (마찰 둘 보정), 공 b 는 make_twins.py 가 e 에 맞춤.",
+ "name": "bang_pla",
+ "timestep": 0.0005,
+ "block": {
+  "size": [
+   0.05,
+   0.05,
+   0.03
+  ],
+  "mass": 0.089566,
+  "friction": 0.2427,
+  "solref": [
+   0.004,
+   1.0
+  ]
+ },
+ "ball": {
+  "radius": 0.025,
+  "mass": 0.078191,
+  "hollow": false,
+  "friction": 1.0,
+  "solref": [
+   -20000.0,
+   -73.846
+  ]
+ },
+ "_task1": {
+  "mu_floor": 0.24266576617956148,
+  "mu_ramp": 0.24892706610262394,
+  "e": 0.4796405363442416
+ }
+}

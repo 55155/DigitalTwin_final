@@ -1,0 +1,866 @@
+[
+ {
+  "case": "alpha_0",
+  "trial": "goal_only_01",
+  "P": 0.9916666666666667,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.8333333333333333,
+   "stroke": 0.0,
+   "acceleration": 4.0,
+   "heading": -0.020000000000000004,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.00978373964212158,
+  "plan_s": 20.633922300010454,
+  "robot_s": 21.040171200002078,
+  "probe_success": true,
+  "probe_err": 0.01909247113174466,
+  "probe_prm": {
+   "speed": 0.8333333333333333,
+   "stroke": 0.0,
+   "acceleration": 4.0,
+   "heading": 0.0,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "trial": "goal_only_02",
+  "P": 0.9833333333333333,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.8333333333333333,
+   "stroke": 0.0,
+   "acceleration": 4.0,
+   "heading": 0.0,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.013153473240490335,
+  "plan_s": 9.292655299999751,
+  "robot_s": 21.126023199991323,
+  "probe_success": true,
+  "probe_err": 0.013153473240490335,
+  "probe_prm": {
+   "speed": 0.8333333333333333,
+   "stroke": 0.0,
+   "acceleration": 4.0,
+   "heading": 0.0,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "trial": "goal_only_03",
+  "P": 0.975,
+  "P_mc": 0.9666666666666667,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.5333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.06,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.00777798325252075,
+  "plan_s": 10.411961500009056,
+  "robot_s": 21.43479039997328,
+  "probe_success": true,
+  "probe_err": 0.00777798325252075,
+  "probe_prm": {
+   "speed": 0.5333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.06,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "trial": "goal_only_04",
+  "P": 1.0,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.6333333333333333,
+   "stroke": 0.06,
+   "acceleration": 4.0,
+   "heading": -0.04000000000000001,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.01783678306763721,
+  "plan_s": 19.11284869996598,
+  "robot_s": 21.283730099967215,
+  "probe_success": true,
+  "probe_err": 0.019506737085154595,
+  "probe_prm": {
+   "speed": 0.6666666666666667,
+   "stroke": 0.03,
+   "acceleration": 4.0,
+   "heading": -0.020000000000000004,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "trial": "goal_only_05",
+  "P": 0.9777777777777777,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.6666666666666667,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.01999999999999999,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.010459024784474932,
+  "plan_s": 9.93669120001141,
+  "robot_s": 21.369867599976715,
+  "probe_success": true,
+  "probe_err": 0.010459024784474932,
+  "probe_prm": {
+   "speed": 0.6666666666666667,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.01999999999999999,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "trial": "pose_only_01",
+  "P": 0.975,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.6000000000000001,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.008378013286947004,
+  "plan_s": 9.744825300003868,
+  "robot_s": 21.313466800027527,
+  "probe_success": true,
+  "probe_err": 0.008378013286947004,
+  "probe_prm": {
+   "speed": 0.6000000000000001,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "trial": "pose_only_02",
+  "P": 0.485,
+  "P_mc": 0.08,
+  "P_clean": 0.6,
+  "params": {
+   "speed": 1.0,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.1,
+   "height": 0.02825
+  },
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.0854404968889263,
+  "plan_s": 17.029537400056142,
+  "robot_s": 22.17220950004412,
+  "probe_success": false,
+  "probe_err": 0.10418669918802179,
+  "probe_prm": {
+   "speed": 0.6000000000000001,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "trial": "pose_only_03",
+  "P": 0.9944444444444445,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.6333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": -0.020000000000000004,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.008470754736285634,
+  "plan_s": 18.58909019996645,
+  "robot_s": 21.65366750000976,
+  "probe_success": true,
+  "probe_err": 0.01707694496778798,
+  "probe_prm": {
+   "speed": 0.6000000000000001,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "trial": "pose_only_04",
+  "P": 0.9944444444444445,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.6333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": -0.020000000000000004,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.008538365274364268,
+  "plan_s": 18.377184199984185,
+  "robot_s": 22.589584600005765,
+  "probe_success": true,
+  "probe_err": 0.018342378901582544,
+  "probe_prm": {
+   "speed": 0.6000000000000001,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "trial": "pose_only_05",
+  "P": 0.425,
+  "P_mc": 0.05999999999999999,
+  "P_clean": 0.6,
+  "params": {
+   "speed": 1.0,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.1,
+   "height": 0.02825
+  },
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.08739813280278001,
+  "plan_s": 16.571932699996978,
+  "robot_s": 23.030734800035134,
+  "probe_success": false,
+  "probe_err": 0.10513133889449192,
+  "probe_prm": {
+   "speed": 0.6000000000000001,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "trial": "both_01",
+  "P": 0.9916666666666667,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.8333333333333333,
+   "stroke": 0.0,
+   "acceleration": 4.0,
+   "heading": -0.020000000000000004,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.009159043851616273,
+  "plan_s": 20.055691299960017,
+  "robot_s": 21.98993999999948,
+  "probe_success": true,
+  "probe_err": 0.01673561255824416,
+  "probe_prm": {
+   "speed": 0.8333333333333333,
+   "stroke": 0.0,
+   "acceleration": 4.0,
+   "heading": 0.0,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "trial": "both_02",
+  "P": 1.0,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.8,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.1,
+   "height": 0.02825
+  },
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.077270789062619,
+  "plan_s": 15.272851100016851,
+  "robot_s": 22.75783399998909,
+  "probe_success": false,
+  "probe_err": 0.1046954527635822,
+  "probe_prm": {
+   "speed": 0.8333333333333333,
+   "stroke": 0.0,
+   "acceleration": 4.0,
+   "heading": 0.0,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "trial": "both_03",
+  "P": 0.9416666666666667,
+  "P_mc": 0.06666666666666667,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.9666666666666666,
+   "stroke": 0.06,
+   "acceleration": 4.0,
+   "heading": 0.1,
+   "height": 0.02825
+  },
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.04832230198321888,
+  "plan_s": 18.394448899955023,
+  "robot_s": 22.36381099995924,
+  "probe_success": false,
+  "probe_err": 0.06557830276026189,
+  "probe_prm": {
+   "speed": 0.5333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.06,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "trial": "both_04",
+  "P": 0.9916666666666667,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.6000000000000001,
+   "stroke": 0.06,
+   "acceleration": 4.0,
+   "heading": -0.08,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.004484417115189333,
+  "plan_s": 19.787363400042523,
+  "robot_s": 21.909522700007074,
+  "probe_success": true,
+  "probe_err": 0.019378181544374914,
+  "probe_prm": {
+   "speed": 0.6666666666666667,
+   "stroke": 0.03,
+   "acceleration": 4.0,
+   "heading": -0.020000000000000004,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "trial": "both_05",
+  "P": 0.16,
+  "P_mc": 0.0,
+  "P_clean": 0.6,
+  "params": {
+   "speed": 1.0,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.1,
+   "height": 0.02825
+  },
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.10101252240474697,
+  "plan_s": 16.47691790002864,
+  "robot_s": 22.697141299955547,
+  "probe_success": false,
+  "probe_err": 0.1167425071762313,
+  "probe_prm": {
+   "speed": 0.6666666666666667,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.01999999999999999,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "goal_only_01",
+  "P": 1.0,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.6333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": -0.020000000000000004,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.007445562345186382,
+  "plan_s": 14.720939999970142,
+  "robot_s": 22.35725130001083,
+  "probe_success": true,
+  "probe_err": 0.024428509118105974,
+  "probe_prm": {
+   "speed": 0.6333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "goal_only_02",
+  "P": 1.0,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.5666666666666667,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.01999999999999999,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.013890158056313844,
+  "plan_s": 6.827648899983615,
+  "robot_s": 21.279865799995605,
+  "probe_success": true,
+  "probe_err": 0.013890158056313844,
+  "probe_prm": {
+   "speed": 0.5666666666666667,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.01999999999999999,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "goal_only_03",
+  "P": 0.4,
+  "P_mc": 0.05333333333333334,
+  "P_clean": 0.4,
+  "params": {
+   "speed": 0.8333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.1,
+   "height": 0.02825
+  },
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.0824673440950521,
+  "plan_s": 12.592300900083501,
+  "robot_s": 21.191896700009238,
+  "probe_success": false,
+  "probe_err": 0.06859883207325126,
+  "probe_prm": {
+   "speed": 0.5666666666666667,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.01999999999999999,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "goal_only_04",
+  "P": 1.0,
+  "P_mc": 0.9333333333333333,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.5,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.0,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.018546205877321448,
+  "plan_s": 13.739989499968942,
+  "robot_s": 21.108435600006487,
+  "probe_success": false,
+  "probe_err": 0.0332898314712354,
+  "probe_prm": {
+   "speed": 0.5,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "goal_only_05",
+  "P": 0.7933333333333334,
+  "P_mc": 0.8,
+  "P_clean": 0.8,
+  "params": {
+   "speed": 0.9333333333333333,
+   "stroke": 0.03,
+   "acceleration": 4.0,
+   "heading": 0.0,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.002258255043589218,
+  "plan_s": 17.093991699977778,
+  "robot_s": 20.937567699991632,
+  "probe_success": true,
+  "probe_err": 0.023993729383548247,
+  "probe_prm": {
+   "speed": 0.9666666666666666,
+   "stroke": 0.03,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "pose_only_01",
+  "P": 1.0,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.6666666666666667,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": -0.020000000000000004,
+   "height": 0.02825
+  },
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.09966321808956756,
+  "plan_s": 14.684187600039877,
+  "robot_s": 21.13637690001633,
+  "probe_success": true,
+  "probe_err": 0.023511763188246198,
+  "probe_prm": {
+   "speed": 0.6333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "pose_only_02",
+  "P": 0.020000000000000004,
+  "P_mc": 0.0,
+  "P_clean": 0.2,
+  "params": {
+   "speed": 1.0,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.1,
+   "height": 0.02825
+  },
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.0755638120369376,
+  "plan_s": 13.256181799981277,
+  "robot_s": 21.223102400021162,
+  "probe_success": false,
+  "probe_err": 0.10063274425527477,
+  "probe_prm": {
+   "speed": 0.6333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "pose_only_03",
+  "P": 1.0,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.6666666666666667,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.0,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.0037334837765336656,
+  "plan_s": 14.290825100033544,
+  "robot_s": 20.928152000007685,
+  "probe_success": true,
+  "probe_err": 0.02010287613803641,
+  "probe_prm": {
+   "speed": 0.6333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "pose_only_04",
+  "P": 1.0,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.6666666666666667,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": -0.020000000000000004,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.006086215673240846,
+  "plan_s": 14.050906600023154,
+  "robot_s": 21.140498900029343,
+  "probe_success": true,
+  "probe_err": 0.018535903637712653,
+  "probe_prm": {
+   "speed": 0.6333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "pose_only_05",
+  "P": 0.05833333333333334,
+  "P_mc": 0.0,
+  "P_clean": 0.2,
+  "params": {
+   "speed": 1.0,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.1,
+   "height": 0.02825
+  },
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.07531427265942071,
+  "plan_s": 12.308199100021739,
+  "robot_s": 18.522866199957207,
+  "probe_success": false,
+  "probe_err": 0.09870034901442204,
+  "probe_prm": {
+   "speed": 0.6333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "both_01",
+  "P": 1.0,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.6666666666666667,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": -0.020000000000000004,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.009694322949092362,
+  "plan_s": 13.51252009999007,
+  "robot_s": 17.938161900034174,
+  "probe_success": true,
+  "probe_err": 0.026851181135839935,
+  "probe_prm": {
+   "speed": 0.6333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "both_02",
+  "P": 0.14333333333333334,
+  "P_mc": 0.013333333333333334,
+  "P_clean": 0.4,
+  "params": {
+   "speed": 0.8999999999999999,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.1,
+   "height": 0.02825
+  },
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.05911183966509887,
+  "plan_s": 11.738501299987547,
+  "robot_s": 18.286799900000915,
+  "probe_success": false,
+  "probe_err": 0.0883442007172328,
+  "probe_prm": {
+   "speed": 0.5666666666666667,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.01999999999999999,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "both_03",
+  "P": 0.4,
+  "P_mc": 0.09333333333333334,
+  "P_clean": 0.4,
+  "params": {
+   "speed": 0.8,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.1,
+   "height": 0.02825
+  },
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.04821392168881074,
+  "plan_s": 11.599844600015786,
+  "robot_s": 17.760621799970977,
+  "probe_success": false,
+  "probe_err": 0.06574034214733111,
+  "probe_prm": {
+   "speed": 0.5666666666666667,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.01999999999999999,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "both_04",
+  "P": 0.9777777777777777,
+  "P_mc": 1.0,
+  "P_clean": 1.0,
+  "params": {
+   "speed": 0.8666666666666667,
+   "stroke": 0.0,
+   "acceleration": 4.0,
+   "heading": -0.020000000000000004,
+   "height": 0.02825
+  },
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.01632859111322772,
+  "plan_s": 11.801072600006592,
+  "robot_s": 16.67931660002796,
+  "probe_success": false,
+  "probe_err": 0.033301933712356,
+  "probe_prm": {
+   "speed": 0.5,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "trial": "both_05",
+  "P": 0.4,
+  "P_mc": 0.0,
+  "P_clean": 0.4,
+  "params": {
+   "speed": 1.0,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.1,
+   "height": 0.02825
+  },
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.0870483062841948,
+  "plan_s": 13.03084590000799,
+  "robot_s": 16.65598450001562,
+  "probe_success": false,
+  "probe_err": 0.11081853259477703,
+  "probe_prm": {
+   "speed": 0.9666666666666666,
+   "stroke": 0.03,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ }
+]

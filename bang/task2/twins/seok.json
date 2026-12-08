@@ -1,0 +1,28 @@
+{
+ "_note": "석찬희 Task 1 (task1_solvers/common.py·sim_mujoco.py 보정값). 블록 43x18x12 mm 13 g, 공 지름 40 mm 2.7 g (속 빈 공).",
+ "name": "seok",
+ "timestep": 0.0005,
+ "block": {
+  "size": [
+   0.043,
+   0.018,
+   0.012
+  ],
+  "mass": 0.013,
+  "friction": 0.2241,
+  "solref": [
+   0.005,
+   1.0
+  ]
+ },
+ "ball": {
+  "radius": 0.02,
+  "mass": 0.0027,
+  "hollow": true,
+  "friction": 0.3,
+  "solref": [
+   -20000,
+   -8.27
+  ]
+ }
+}

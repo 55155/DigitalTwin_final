@@ -1,0 +1,207 @@
+{
+ "args": {
+  "twins": [
+   "bang_pla",
+   "seok"
+  ],
+  "tasks": [
+   "alpha",
+   "beta"
+  ],
+  "seeds": 10,
+  "budget": 80,
+  "workers": 12,
+  "video": true,
+  "out": "runs/kim_full"
+ },
+ "probe": {
+  "bang_pla": {
+   "mu": 0.24305583240053066,
+   "e": 0.4796402855906737,
+   "kt": 0.7108080190848896
+  },
+  "seok": {
+   "mu": 0.22439923642393259,
+   "e": 0.9136922467196514,
+   "kt": 0.9038709268336973
+  }
+ },
+ "summary": [
+  {
+   "twin": "bang_pla",
+   "task": "alpha",
+   "method": "baseline",
+   "n": 10,
+   "SR": 0.0,
+   "err_cm_mean": 10.899624490591682,
+   "err_cm_std": 1.7742944746206006,
+   "rollouts_mean": 0.0,
+   "plan_time_s_mean": 0.10179062999086455
+  },
+  {
+   "twin": "bang_pla",
+   "task": "alpha",
+   "method": "variant_a",
+   "n": 10,
+   "SR": 1.0,
+   "err_cm_mean": 0.8440334224891382,
+   "err_cm_std": 0.5190403007387425,
+   "rollouts_mean": 0.0,
+   "plan_time_s_mean": 0.019324380002217367
+  },
+  {
+   "twin": "bang_pla",
+   "task": "alpha",
+   "method": "variant_b",
+   "n": 10,
+   "SR": 0.0,
+   "err_cm_mean": 14.395594384690458,
+   "err_cm_std": 4.338069755697215,
+   "rollouts_mean": 32.2,
+   "plan_time_s_mean": 101.81557090999559
+  },
+  {
+   "twin": "bang_pla",
+   "task": "alpha",
+   "method": "ours",
+   "n": 10,
+   "SR": 1.0,
+   "err_cm_mean": 0.6576657138745924,
+   "err_cm_std": 0.3141629345962877,
+   "rollouts_mean": 38.6,
+   "plan_time_s_mean": 115.81455256001209
+  },
+  {
+   "twin": "bang_pla",
+   "task": "beta",
+   "method": "baseline",
+   "n": 10,
+   "SR": 0.0,
+   "err_cm_mean": 45.558235513392034,
+   "err_cm_std": 16.883365341738834,
+   "rollouts_mean": 0.0,
+   "plan_time_s_mean": 0.02693263999535702
+  },
+  {
+   "twin": "bang_pla",
+   "task": "beta",
+   "method": "variant_a",
+   "n": 10,
+   "SR": 1.0,
+   "err_cm_mean": 6.336928014785078,
+   "err_cm_std": 0.4226146708372649,
+   "rollouts_mean": 0.0,
+   "plan_time_s_mean": 0.010623580001993104
+  },
+  {
+   "twin": "bang_pla",
+   "task": "beta",
+   "method": "variant_b",
+   "n": 10,
+   "SR": 0.0,
+   "err_cm_mean": 13.084389120564628,
+   "err_cm_std": 3.5393925233161783,
+   "rollouts_mean": 80.0,
+   "plan_time_s_mean": 539.3778218000022
+  },
+  {
+   "twin": "bang_pla",
+   "task": "beta",
+   "method": "ours",
+   "n": 10,
+   "SR": 1.0,
+   "err_cm_mean": 3.496169471681727,
+   "err_cm_std": 0.3444029087983211,
+   "rollouts_mean": 80.0,
+   "plan_time_s_mean": 573.2282142899872
+  },
+  {
+   "twin": "seok",
+   "task": "alpha",
+   "method": "baseline",
+   "n": 10,
+   "SR": 0.0,
+   "err_cm_mean": 11.931540870376224,
+   "err_cm_std": 2.1794578966880933,
+   "rollouts_mean": 0.0,
+   "plan_time_s_mean": 0.016885560000082477
+  },
+  {
+   "twin": "seok",
+   "task": "alpha",
+   "method": "variant_a",
+   "n": 10,
+   "SR": 1.0,
+   "err_cm_mean": 0.757438693945504,
+   "err_cm_std": 0.28877838825435487,
+   "rollouts_mean": 0.0,
+   "plan_time_s_mean": 0.01166852000169456
+  },
+  {
+   "twin": "seok",
+   "task": "alpha",
+   "method": "variant_b",
+   "n": 10,
+   "SR": 0.0,
+   "err_cm_mean": 16.855048409356804,
+   "err_cm_std": 3.7315369797468803,
+   "rollouts_mean": 36.5,
+   "plan_time_s_mean": 121.02199098999263
+  },
+  {
+   "twin": "seok",
+   "task": "alpha",
+   "method": "ours",
+   "n": 10,
+   "SR": 1.0,
+   "err_cm_mean": 0.5230237822071295,
+   "err_cm_std": 0.220840278552805,
+   "rollouts_mean": 42.9,
+   "plan_time_s_mean": 153.77080334000055
+  },
+  {
+   "twin": "seok",
+   "task": "beta",
+   "method": "baseline",
+   "n": 10,
+   "SR": 0.4,
+   "err_cm_mean": 79.81091710015637,
+   "err_cm_std": 62.2392214677439,
+   "rollouts_mean": 0.0,
+   "plan_time_s_mean": 0.009757060004631057
+  },
+  {
+   "twin": "seok",
+   "task": "beta",
+   "method": "variant_a",
+   "n": 10,
+   "SR": 0.0,
+   "err_cm_mean": 132.70144495068521,
+   "err_cm_std": 14.840582386044266,
+   "rollouts_mean": 0.0,
+   "plan_time_s_mean": 0.01537037999369204
+  },
+  {
+   "twin": "seok",
+   "task": "beta",
+   "method": "variant_b",
+   "n": 10,
+   "SR": 0.0,
+   "err_cm_mean": 22.119537113748414,
+   "err_cm_std": 38.06577122814071,
+   "rollouts_mean": 80.0,
+   "plan_time_s_mean": 768.2525243199955
+  },
+  {
+   "twin": "seok",
+   "task": "beta",
+   "method": "ours",
+   "n": 10,
+   "SR": 1.0,
+   "err_cm_mean": 3.0741822114054544,
+   "err_cm_std": 1.0295414209095683,
+   "rollouts_mean": 77.2,
+   "plan_time_s_mean": 772.9830080899992
+  }
+ ]
+}

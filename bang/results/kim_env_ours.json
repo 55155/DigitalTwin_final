@@ -1,0 +1,374 @@
+{
+ "summary": {
+  "block": {
+   "success": 10,
+   "n": 10,
+   "mean_err_cm": 1.010497604621706,
+   "robot_rollouts_per_trial": 1,
+   "shared_calib_rollouts": 60,
+   "object_only_library": 400,
+   "mean_plan_s": 3.6505882700090297
+  },
+  "ball": {
+   "success": 9,
+   "n": 10,
+   "mean_err_cm": 9.606523223023151,
+   "robot_rollouts_per_trial": 1,
+   "shared_calib_rollouts": 72,
+   "object_only_library": 400,
+   "mean_plan_s": 47.70727504999377
+  }
+ },
+ "trials": [
+  {
+   "task": "block",
+   "trial": "block_01",
+   "action": {
+    "speed": 0.35,
+    "distance": 0.11000000000000001,
+    "direction_offset": -0.02,
+    "contact_height": 0.021
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.95,
+   "n_cand": 664,
+   "success": true,
+   "reason": "",
+   "err": 0.013268916701204557,
+   "plan_s": 3.4682572000310756
+  },
+  {
+   "task": "block",
+   "trial": "block_02",
+   "action": {
+    "speed": 0.3,
+    "distance": 0.14,
+    "direction_offset": 0.0,
+    "contact_height": 0.021
+   },
+   "P_verify": 1.0,
+   "P_analytic": 1.0,
+   "n_cand": 674,
+   "success": true,
+   "reason": "",
+   "err": 0.011131596651812447,
+   "plan_s": 3.62093430000823
+  },
+  {
+   "task": "block",
+   "trial": "block_03",
+   "action": {
+    "speed": 0.3,
+    "distance": 0.17000000000000004,
+    "direction_offset": 0.0,
+    "contact_height": 0.021
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.925,
+   "n_cand": 724,
+   "success": true,
+   "reason": "",
+   "err": 0.0012727967456082844,
+   "plan_s": 3.642662999976892
+  },
+  {
+   "task": "block",
+   "trial": "block_04",
+   "action": {
+    "speed": 0.44999999999999996,
+    "distance": 0.17000000000000004,
+    "direction_offset": 0.02,
+    "contact_height": 0.021
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.925,
+   "n_cand": 678,
+   "success": true,
+   "reason": "",
+   "err": 0.0028279226855705314,
+   "plan_s": 3.7131198000279255
+  },
+  {
+   "task": "block",
+   "trial": "block_05",
+   "action": {
+    "speed": 0.35,
+    "distance": 0.20000000000000004,
+    "direction_offset": 0.02,
+    "contact_height": 0.021
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.975,
+   "n_cand": 616,
+   "success": true,
+   "reason": "",
+   "err": 0.009575031717333557,
+   "plan_s": 3.5056487999972887
+  },
+  {
+   "task": "block",
+   "trial": "block_06",
+   "action": {
+    "speed": 0.39999999999999997,
+    "distance": 0.11000000000000001,
+    "direction_offset": 0.04,
+    "contact_height": 0.021
+   },
+   "P_verify": 1.0,
+   "P_analytic": 1.0,
+   "n_cand": 660,
+   "success": true,
+   "reason": "",
+   "err": 0.011411448281179834,
+   "plan_s": 3.6175073999911547
+  },
+  {
+   "task": "block",
+   "trial": "block_07",
+   "action": {
+    "speed": 0.39999999999999997,
+    "distance": 0.14,
+    "direction_offset": 0.04,
+    "contact_height": 0.021
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.975,
+   "n_cand": 707,
+   "success": true,
+   "reason": "",
+   "err": 0.011744183283757734,
+   "plan_s": 3.7242895000381395
+  },
+  {
+   "task": "block",
+   "trial": "block_08",
+   "action": {
+    "speed": 0.3,
+    "distance": 0.20000000000000004,
+    "direction_offset": 0.04,
+    "contact_height": 0.021
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.925,
+   "n_cand": 658,
+   "success": true,
+   "reason": "",
+   "err": 0.013148313398982203,
+   "plan_s": 3.6283001999836415
+  },
+  {
+   "task": "block",
+   "trial": "block_09",
+   "action": {
+    "speed": 0.39999999999999997,
+    "distance": 0.11000000000000001,
+    "direction_offset": -0.02,
+    "contact_height": 0.021
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.95,
+   "n_cand": 692,
+   "success": true,
+   "reason": "",
+   "err": 0.009565580642517352,
+   "plan_s": 3.779853700019885
+  },
+  {
+   "task": "block",
+   "trial": "block_10",
+   "action": {
+    "speed": 0.3,
+    "distance": 0.20000000000000004,
+    "direction_offset": -0.02,
+    "contact_height": 0.021
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.925,
+   "n_cand": 646,
+   "success": true,
+   "reason": "",
+   "err": 0.017103970354204082,
+   "plan_s": 3.805308800016064
+  },
+  {
+   "task": "ball",
+   "trial": "ball_01",
+   "action": {
+    "height": 0.22,
+    "speed": 0.45,
+    "range_m": 0.21000000000000008,
+    "open_fraction": 0.4,
+    "direction_offset": -0.03
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.825,
+   "n_cand": 5448,
+   "success": true,
+   "reason": "",
+   "err": 0.0745185659582538,
+   "plan_s": 50.7866623000009
+  },
+  {
+   "task": "ball",
+   "trial": "ball_02",
+   "action": {
+    "height": 0.22,
+    "speed": 0.5,
+    "range_m": 0.2400000000000001,
+    "open_fraction": 0.4,
+    "direction_offset": 0.0
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.8,
+   "n_cand": 5448,
+   "success": true,
+   "reason": "",
+   "err": 0.07789346516000598,
+   "plan_s": 48.73630960000446
+  },
+  {
+   "task": "ball",
+   "trial": "ball_03",
+   "action": {
+    "height": 0.22,
+    "speed": 0.5,
+    "range_m": 0.2300000000000001,
+    "open_fraction": 0.4,
+    "direction_offset": 0.03
+   },
+   "P_verify": 0.5416666666666666,
+   "P_analytic": 0.85,
+   "n_cand": 5448,
+   "success": false,
+   "reason": "ball_left_workspace",
+   "err": 0.27224019338167316,
+   "plan_s": 42.67184750002343
+  },
+  {
+   "task": "ball",
+   "trial": "ball_04",
+   "action": {
+    "height": 0.22,
+    "speed": 0.5,
+    "range_m": 0.2300000000000001,
+    "open_fraction": 0.4,
+    "direction_offset": 0.03
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.775,
+   "n_cand": 5448,
+   "success": true,
+   "reason": "",
+   "err": 0.07785051602227908,
+   "plan_s": 49.811677199963015
+  },
+  {
+   "task": "ball",
+   "trial": "ball_05",
+   "action": {
+    "height": 0.22,
+    "speed": 0.5,
+    "range_m": 0.20000000000000007,
+    "open_fraction": 0.2,
+    "direction_offset": 0.03
+   },
+   "P_verify": 0.9583333333333334,
+   "P_analytic": 0.8,
+   "n_cand": 5448,
+   "success": true,
+   "reason": "",
+   "err": 0.07789586430314789,
+   "plan_s": 47.20464949996676
+  },
+  {
+   "task": "ball",
+   "trial": "ball_06",
+   "action": {
+    "height": 0.22,
+    "speed": 0.5,
+    "range_m": 0.20000000000000007,
+    "open_fraction": 0.3,
+    "direction_offset": -0.03
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.775,
+   "n_cand": 5448,
+   "success": true,
+   "reason": "",
+   "err": 0.07456655293698725,
+   "plan_s": 49.70744149998063
+  },
+  {
+   "task": "ball",
+   "trial": "ball_07",
+   "action": {
+    "height": 0.3,
+    "speed": 0.5,
+    "range_m": 0.2600000000000001,
+    "open_fraction": 0.4,
+    "direction_offset": 0.03
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.825,
+   "n_cand": 5448,
+   "success": true,
+   "reason": "",
+   "err": 0.0779152656696446,
+   "plan_s": 43.39717969996855
+  },
+  {
+   "task": "ball",
+   "trial": "ball_08",
+   "action": {
+    "height": 0.22,
+    "speed": 0.5,
+    "range_m": 0.2300000000000001,
+    "open_fraction": 0.4,
+    "direction_offset": -0.03
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.775,
+   "n_cand": 5448,
+   "success": true,
+   "reason": "",
+   "err": 0.07784652248467605,
+   "plan_s": 51.55313259997638
+  },
+  {
+   "task": "ball",
+   "trial": "ball_09",
+   "action": {
+    "height": 0.22,
+    "speed": 0.45,
+    "range_m": 0.18000000000000005,
+    "open_fraction": 0.2,
+    "direction_offset": -0.03
+   },
+   "P_verify": 1.0,
+   "P_analytic": 0.775,
+   "n_cand": 5448,
+   "success": true,
+   "reason": "",
+   "err": 0.07785025600581781,
+   "plan_s": 46.81253840000136
+  },
+  {
+   "task": "ball",
+   "trial": "ball_10",
+   "action": {
+    "height": 0.22,
+    "speed": 0.5,
+    "range_m": 0.2300000000000001,
+    "open_fraction": 0.4,
+    "direction_offset": 0.0
+   },
+   "P_verify": 0.9166666666666666,
+   "P_analytic": 0.825,
+   "n_cand": 5448,
+   "success": true,
+   "reason": "",
+   "err": 0.07207512037982952,
+   "plan_s": 46.3913122000522
+  }
+ ]
+}
