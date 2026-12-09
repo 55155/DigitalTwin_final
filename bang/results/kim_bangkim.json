@@ -1,0 +1,182 @@
+[
+ {
+  "task": "block",
+  "trial": "block_01",
+  "success": true,
+  "reason": "",
+  "err": 0.011902993579850979,
+  "rollouts": 12,
+  "plan_s": 1.3037057999754325
+ },
+ {
+  "task": "block",
+  "trial": "block_02",
+  "success": true,
+  "reason": "",
+  "err": 0.0014408188999470556,
+  "rollouts": 23,
+  "plan_s": 2.323246400046628
+ },
+ {
+  "task": "block",
+  "trial": "block_03",
+  "success": true,
+  "reason": "",
+  "err": 0.0012727967457148216,
+  "rollouts": 14,
+  "plan_s": 1.4640348000102676
+ },
+ {
+  "task": "block",
+  "trial": "block_04",
+  "success": true,
+  "reason": "",
+  "err": 0.0028279242280155378,
+  "rollouts": 14,
+  "plan_s": 1.509259300015401
+ },
+ {
+  "task": "block",
+  "trial": "block_05",
+  "success": true,
+  "reason": "",
+  "err": 0.006571886077832481,
+  "rollouts": 14,
+  "plan_s": 1.5554246000247076
+ },
+ {
+  "task": "block",
+  "trial": "block_06",
+  "success": true,
+  "reason": "",
+  "err": 0.005981609638894334,
+  "rollouts": 15,
+  "plan_s": 1.3420398999587633
+ },
+ {
+  "task": "block",
+  "trial": "block_07",
+  "success": true,
+  "reason": "",
+  "err": 0.01174418202628149,
+  "rollouts": 13,
+  "plan_s": 1.2223903999547474
+ },
+ {
+  "task": "block",
+  "trial": "block_08",
+  "success": true,
+  "reason": "",
+  "err": 0.0053589198028355526,
+  "rollouts": 13,
+  "plan_s": 1.4758830000064336
+ },
+ {
+  "task": "block",
+  "trial": "block_09",
+  "success": true,
+  "reason": "",
+  "err": 0.0062086735249859,
+  "rollouts": 15,
+  "plan_s": 1.4005496999598108
+ },
+ {
+  "task": "block",
+  "trial": "block_10",
+  "success": true,
+  "reason": "",
+  "err": 0.010344306218211925,
+  "rollouts": 21,
+  "plan_s": 2.2781431000330485
+ },
+ {
+  "task": "ball",
+  "trial": "ball_01",
+  "success": true,
+  "reason": "",
+  "err": 0.07451856595825546,
+  "rollouts": 24,
+  "plan_s": 3.519520999980159
+ },
+ {
+  "task": "ball",
+  "trial": "ball_02",
+  "success": true,
+  "reason": "",
+  "err": 0.07460435825619652,
+  "rollouts": 24,
+  "plan_s": 3.225465899973642
+ },
+ {
+  "task": "ball",
+  "trial": "ball_03",
+  "success": true,
+  "reason": "",
+  "err": 0.07597928137612672,
+  "rollouts": 24,
+  "plan_s": 2.782019499980379
+ },
+ {
+  "task": "ball",
+  "trial": "ball_04",
+  "success": true,
+  "reason": "",
+  "err": 0.07264767521092567,
+  "rollouts": 24,
+  "plan_s": 3.3529197000316344
+ },
+ {
+  "task": "ball",
+  "trial": "ball_05",
+  "success": true,
+  "reason": "",
+  "err": 0.07394435520523907,
+  "rollouts": 24,
+  "plan_s": 3.34228359995177
+ },
+ {
+  "task": "ball",
+  "trial": "ball_06",
+  "success": true,
+  "reason": "",
+  "err": 0.07432473673299507,
+  "rollouts": 24,
+  "plan_s": 3.2771309000090696
+ },
+ {
+  "task": "ball",
+  "trial": "ball_07",
+  "success": true,
+  "reason": "",
+  "err": 0.07484870289029281,
+  "rollouts": 24,
+  "plan_s": 2.827821600018069
+ },
+ {
+  "task": "ball",
+  "trial": "ball_08",
+  "success": true,
+  "reason": "",
+  "err": 0.07388967495722185,
+  "rollouts": 24,
+  "plan_s": 3.128754100005608
+ },
+ {
+  "task": "ball",
+  "trial": "ball_09",
+  "success": true,
+  "reason": "",
+  "err": 0.07437276778179354,
+  "rollouts": 24,
+  "plan_s": 3.0920588999870233
+ },
+ {
+  "task": "ball",
+  "trial": "ball_10",
+  "success": true,
+  "reason": "",
+  "err": 0.07207512037982974,
+  "rollouts": 24,
+  "plan_s": 3.0537744000321254
+ }
+]

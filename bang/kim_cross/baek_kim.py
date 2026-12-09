@@ -16,6 +16,8 @@
   α: speed = ABC v, stroke = ABC stroke, 가속도 4 (ABC A_ACC), 방향 0, 높이 = ABC 밀기 높이.
   β: speed = ABC v, 놓는 지점 y·높이 = ABC Y_REL·H_REL, x 오프셋 0, 여는 시각 0.
 
+BANGKIM (방성진 + 김선태): 초기 행동만 방성진 방법(해석식 + Δ)이 고른 행동으로 바꾸고, 탐색은 그대로.
+  예) python baek_kim.py --cases beta --methods BANGKIM --budget 24 --out runs/baek_bangkim
 예) python baek_kim.py --cases alpha_0 alpha_10 beta --groups both --workers 10
 """
 import argparse
@@ -93,14 +95,17 @@ def seed_from_abc(env, obs, coef):
 class KimSearchPolicy:
     """CEMPolicy 와 같은 자리에 끼우는 정책: reset 에서 탐색하고 고른 궤적을 실행한다."""
 
-    def __init__(self, budget, seed, coef):
-        self.budget, self.seed, self.coef = budget, seed, coef
+    def __init__(self, budget, seed, coef, init=None):
+        self.budget, self.seed, self.coef, self.init = budget, seed, coef, init
 
     def reset(self, env, obs):
         t0 = time.monotonic()
         task = env.task
         names, lo, hi, _, spread = space(task)
-        init = seed_from_abc(env, obs, self.coef)
+        if self.init is None:
+            init = seed_from_abc(env, obs, self.coef)
+        else:                                                  # BANGKIM: 방성진 계획 행동에서 시작
+            init = np.clip([self.init[n] for n in names], lo, hi)
         rng = np.random.default_rng(self.seed)
 
         def evaluate(x):
@@ -138,8 +143,19 @@ class KimSearchPolicy:
         return self.selected.command(t)
 
 
+def bang_action(case, trial_name):
+    """방성진 방법(해석식 + Δ)이 같은 시행에서 고른 행동 (runs/baek_drop|baek_slide/test.json, 25 µs)."""
+    if case == "beta":
+        rows = json.loads((HERE / "runs" / "baek_drop" / "test.json").read_text(encoding="utf-8"))
+        r = next(r for r in rows if r["trial"] == trial_name)
+    else:
+        rows = json.loads((HERE / "runs" / "baek_slide" / "test.json").read_text(encoding="utf-8"))
+        r = next(r for r in rows if r["trial"] == trial_name and r["case"] == case)
+    return r["params"]
+
+
 def run_trial(case, method, trial_name, trial, out_dir, budget):
-    """method: ABC (백승렬 해석식, 탐색 없음) 또는 KIM (김선태 탐색)."""
+    """method: ABC (백승렬 해석식, 탐색 없음), KIM (김선태 탐색), BANGKIM (방성진 행동에서 시작하는 김선태 탐색)."""
     out = Path(out_dir) / f"{case}_{trial_name}_{method}"
     done = out / "summary.json"
     if done.exists():
@@ -149,7 +165,8 @@ def run_trial(case, method, trial_name, trial, out_dir, budget):
     coef = copy.deepcopy(runtime.protocol()["coefficients"])
     if env.task == "alpha":
         coef["mu"] = float(env.model.pair_friction[env.model.pair("box_slope").id, 0])
-    policy = KimSearchPolicy(budget, seed=0, coef=coef) if method == "KIM" else None
+    init = bang_action(case, trial_name) if method == "BANGKIM" else None
+    policy = KimSearchPolicy(budget, seed=0, coef=coef, init=init) if method in ("KIM", "BANGKIM") else None
     factory = (lambda _: policy) if policy else runtime.POLICIES[env.task]
     r = episode(env.task, method, coef, trial["pose_seed"], out, env=env, policy_factory=factory)
     row = dict(case=case, method=method, trial=trial_name, group=trial["group"], success=bool(r["success"]),
@@ -179,7 +196,7 @@ def main():
     # 비싼 KIM 을 먼저, 'both' 그룹부터 (중간에 끊어도 쓸 수 있게)
     order = {"both": 0, "goal_only": 1, "pose_only": 2}
     jobs = sorted(((c, m, k, t) for c in a.cases for m in a.methods for k, t in trials.items()),
-                  key=lambda j: (j[1] != "KIM", order[j[3]["group"]], j[2], j[0]))
+                  key=lambda j: (j[1] not in ("KIM", "BANGKIM"), order[j[3]["group"]], j[2], j[0]))
     t0 = time.perf_counter()
     rows = []
     with ProcessPoolExecutor(a.workers) as pool:

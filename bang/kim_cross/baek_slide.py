@@ -24,12 +24,13 @@ import numpy as np
 
 import baek_drop                                   # noqa: F401  (경로 설정)
 from baek_drop import quat_to_mat
+import baek_dt                                     # noqa: E402
 import runtime                                     # noqa: E402
 from cem import CandidateTrajectory, SPACES        # noqa: E402
 from episode import episode                        # noqa: E402
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE / "runs" / "baek_slide"
+OUT = HERE / "runs" / ("baek_slide" + baek_dt.SUFFIX)
 BAEK = HERE / "external" / "baek_abc_cem"
 CASES = ("alpha_0", "alpha_10")
 NAMES, LO, HI, _ = SPACES["alpha"]
@@ -227,8 +228,9 @@ class Slider:
         d.qpos[self.q:self.q + 7] = qpos
         d.qvel[self.dv:self.dv + 6] = qvel
         mujoco.mj_forward(m, d)
+        k = max(1, round(1e-3 / m.opt.timestep))           # 판정 ≈ 1 ms 마다 (25 µs 에서 40 스텝)
         while d.time < t_max:
-            mujoco.mj_step(m, d, nstep=40)
+            mujoco.mj_step(m, d, nstep=k)
             if d.time > .1 and np.linalg.norm(d.qvel[self.dv:self.dv + 6]) < .005:
                 break
         m.pair_friction[self.pair, :2] = self.mu0
@@ -263,7 +265,9 @@ def library_job(case, rm, n, seed):
 
 
 # ───────────── 4) 계획 ─────────────
-def plan(case, rm, lib, obs, goal_offset, calib_rows, top=8, n_mc=30, seed=11):
+def plan(case, rm, lib, obs, goal_offset, calib_rows, top=8, n_mc=30, seed=11, stable_w=0.0):
+    """stable_w > 0: 안정적으로 미끄러지는 밀기 우선. 놓는 순간 예측 회전 속도 |ω_z| [rad/s] 당 감점
+    (회전하며 미끄러지면 멈춤 위치가 흩어진다)."""
     sl = Slider(case)
     goal, block0 = np.asarray(obs["goal"]), np.asarray(obs["block_pos"])
     dpar = np.array([s["d_par"] for s in lib["samples"]])
@@ -284,8 +288,10 @@ def plan(case, rm, lib, obs, goal_offset, calib_rows, top=8, n_mc=30, seed=11):
                 pts = rest + np.outer(dpar[w] * k[w], u) + np.outer(dperp[w] * k[w], nrm) if w.any() else rest[None]
                 pc = knn_clean(calib_rows, prm)
                 P = pc * float(np.mean(np.all(np.abs(pts - goal) + 0.0283 < HALF, axis=1)))
-                cands.append(dict(P=P, P_clean=pc, prm=prm, err=float(np.linalg.norm(rest - goal))))
-    cands.sort(key=lambda c: (-c["P"], c["err"]))
+                wz = float(abs(s[8]))
+                cands.append(dict(P=P, P_clean=pc, prm=prm, err=float(np.linalg.norm(rest - goal)), wz=wz,
+                                  score=P - stable_w * wz))
+    cands.sort(key=lambda c: (-c["score"], c["err"]))
     rng = np.random.default_rng(seed)
     for c in cands[:top]:
         s = predict(rm, c["prm"])
@@ -296,7 +302,7 @@ def plan(case, rm, lib, obs, goal_offset, calib_rows, top=8, n_mc=30, seed=11):
             p, ext = sl.run(qp, qv, mu_scale=1 + rng.normal(0, SIGMA_MU))
             ok += sl.inside(p, ext, goal)
         c["P_mc"] = c["P_clean"] * ok / n_mc
-    best = max(cands[:top], key=lambda c: (c["P_mc"], c["P"]))
+    best = max(cands[:top], key=lambda c: (c["P_mc"] - stable_w * c["wz"], c["P"]))
     return best
 
 
@@ -341,11 +347,11 @@ def cmd_library(a):
     (OUT / "library.json").write_text(json.dumps(libs, default=float), encoding="utf-8")
 
 
-def test_job(case, name, trial, rm, lib, calib_rows, probe=False):
+def test_job(case, name, trial, rm, lib, calib_rows, probe=False, stable_w=0.0):
     env = runtime.make_env(case, trial["goal_offset_m"])
     obs = env.reset(trial["pose_seed"])
     t0 = time.perf_counter()
-    best = plan(case, rm, lib, obs, trial["goal_offset_m"], calib_rows)
+    best = plan(case, rm, lib, obs, trial["goal_offset_m"], calib_rows, stable_w=stable_w)
     t_plan = time.perf_counter() - t0
     extra = {}
     if probe:
@@ -361,8 +367,8 @@ def test_job(case, name, trial, rm, lib, calib_rows, probe=False):
             t1 = time.perf_counter()
             best = plan(case, rm2, lib, obs, trial["goal_offset_m"], pc_rows)
             t_plan += time.perf_counter() - t1
-    r = robot_push(case, best["prm"], trial["goal_offset_m"], trial["pose_seed"], f"{case}_{name}", str(OUT / ("test_probe" if probe else "test")))
-    return dict(case=case, trial=name, P=best["P"], P_mc=best["P_mc"], P_clean=best["P_clean"], params=best["prm"], success=r["success"],
+    r = robot_push(case, best["prm"], trial["goal_offset_m"], trial["pose_seed"], f"{case}_{name}", str(OUT / ("test_probe" if probe else ("test_stable" if stable_w else "test"))))
+    return dict(case=case, trial=name, wz=best["wz"], P=best["P"], P_mc=best["P_mc"], P_clean=best["P_clean"], params=best["prm"], success=r["success"],
                 failures=r["failures"], center_error_m=r["center_error_m"], plan_s=t_plan, robot_s=r["wall_s"], **extra)
 
 
@@ -373,7 +379,7 @@ def cmd_test(a):
     t0 = time.perf_counter()
     rows = []
     with ProcessPoolExecutor(a.workers) as pool:
-        futs = [pool.submit(test_job, c, n, t, cal["models"][c], libs[c], [r for r in cal["rows"] if r["case"] == c], a.probe)
+        futs = [pool.submit(test_job, c, n, t, cal["models"][c], libs[c], [r for r in cal["rows"] if r["case"] == c], a.probe, a.stable)
                 for c in CASES for n, t in trials.items()]
         for f in futs:
             r = f.result()
@@ -384,7 +390,7 @@ def cmd_test(a):
     for c in CASES:
         sub = [r for r in rows if r["case"] == c]
         print(f"{c}: {sum(r['success'] for r in sub)}/{len(sub)}, 오차 {100 * np.mean([r['center_error_m'] for r in sub]):.1f} cm")
-    (OUT / ("test_probe.json" if a.probe else "test.json")).write_text(json.dumps(rows, indent=1, default=float), encoding="utf-8")
+    (OUT / ("test_probe.json" if a.probe else ("test_stable.json" if a.stable else "test.json"))).write_text(json.dumps(rows, indent=1, default=float), encoding="utf-8")
 
 
 def main():
@@ -394,6 +400,7 @@ def main():
     ap.add_argument("--n", type=int, default=60)
     ap.add_argument("--extend", action="store_true")
     ap.add_argument("--probe", action="store_true", help="test: 트윈 시험 밀기 1번으로 놓는 상태 잔차 보정")
+    ap.add_argument("--stable", type=float, default=0.0, help="test: 안정 미끄럼 항 가중치 (예측 |ω_z| 1 rad/s 당 감점)")
     a = ap.parse_args()
     {"calib": cmd_calib, "library": cmd_library, "test": cmd_test}[a.stage](a)
 

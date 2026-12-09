@@ -41,8 +41,10 @@ import runtime                                    # noqa: E402
 from cem import CandidateTrajectory, SPACES       # noqa: E402
 from environment import ORIGIN                    # noqa: E402
 from episode import episode                       # noqa: E402
+import baek_dt                                    # noqa: E402  ($env:BAEK_DT 가 있으면 timestep 변경)
+baek_dt.install()
 
-OUT = HERE / "runs" / "baek_drop"
+OUT = HERE / "runs" / ("baek_drop" + baek_dt.SUFFIX)
 SCENE = BAEK / "environments" / "beta" / "scene.xml"
 R_CYL, H_CYL = 0.016, 0.027           # 반지름, 반높이
 SETTINGS = [dict(speed=v, release_height=h) for h in (0.35, 0.25) for v in (0.45, 0.65, 0.85)]
@@ -201,8 +203,9 @@ class Dropper:
         d.qvel[self.dv:self.dv + 6] = qvel
         mujoco.mj_forward(m, d)
         impacts, prev, last = [], False, -1.0
+        k = max(1, round(1e-4 / m.opt.timestep))           # 사건 표본 ≈ 100 µs (25 µs 에서 4 스텝)
         while d.time < t_max and len(impacts) < 2:
-            mujoco.mj_step(m, d, nstep=4)
+            mujoco.mj_step(m, d, nstep=k)
             pts, surf = [], None
             for c in d.contact[:d.ncon]:
                 g = {int(c.geom1), int(c.geom2)}
@@ -292,6 +295,9 @@ def bounce_samples(lib):
     return np.array(D), np.array(err)
 
 
+STABLE_W = 0.0      # >0: 해석식 안정성 항 (첫 충돌 기울기 [deg] 당 감점). test --stable 로 켠다.
+
+
 def plan_for_goal(libs, goal, models=None, goal_offset=None, top=10, n_mc=40):
     """1단계: 각 설정·놓는 x 오프셋·y 격자에서 (해석식 첫 충돌 + 라이브러리 Δ) 로 P(바구니 안) 를 매긴다.
     2단계: 상위 후보만 바구니가 있는 물체 장면에서 n_mc 번 떨궈 (벽 넘기 포함) P 최대를 고른다."""
@@ -312,6 +318,19 @@ def plan_for_goal(libs, goal, models=None, goal_offset=None, top=10, n_mc=40):
                 p = float(np.mean(np.all(np.abs(second - goal) <= half, axis=1)))
                 cands.append(dict(score=p - 1e-3 * (abs(xo) / .08), P=p, k=lib["k"], x_off=float(xo), y=float(y)))
     cands.sort(key=lambda c: -c["score"])
+    if STABLE_W > 0 and models is not None:
+        # 안정적으로 닿는 놓기: 상위 후보마다 해석식 첫 충돌(포물선 + 회전)의 축 기울기를 구해 감점.
+        # 기울기가 작을수록 바닥면으로 평평하게 닿아 튐이 덜 흩어진다고 본다.
+        pool = cands[:60]
+        for c in pool:
+            s_ = SETTINGS[c["k"]]
+            tgt = np.array([goal[0] + c["x_off"], c["y"], s_["release_height"]])
+            mu = predict_state(models[c["k"]], tgt)
+            fi = first_impact(mu[:3] + tgt, mu[3:7], mu[7:10], mu[10:13])
+            c["tilt"] = fi["tilt_deg"]
+            c["score"] = c["P"] - STABLE_W * fi["tilt_deg"]
+        pool.sort(key=lambda c: -c["score"])
+        cands = pool
     best = cands[0]
     if models is not None and goal_offset is not None:
         for c in cands[:top]:
@@ -319,7 +338,7 @@ def plan_for_goal(libs, goal, models=None, goal_offset=None, top=10, n_mc=40):
             prm = dict(speed=s["speed"], release_y=c["y"], release_height=s["release_height"],
                        release_x_offset=c["x_off"], open_delay=0.0)
             c["P_mc"] = verify_job(prm, goal, goal_offset, models[c["k"]], n_mc, 11)
-        best = max(cands[:top], key=lambda c: (c["P_mc"], c["P"]))
+        best = max(cands[:top], key=lambda c: (c["P_mc"] - STABLE_W * c.get("tilt", 0.0), c["P"]))
     s = SETTINGS[best["k"]]
     params = dict(speed=s["speed"], release_y=best["y"], release_height=s["release_height"],
                   release_x_offset=best["x_off"], open_delay=0.0)
@@ -393,18 +412,20 @@ def cmd_library(a):
     print(f"저장 {OUT / 'library.json'} ({time.perf_counter() - t0:.0f}s)")
 
 
-def test_job(name, trial, libs, models, n_verify):
+def test_job(name, trial, libs, models, n_verify, stable_w=0.0):
+    global STABLE_W
+    STABLE_W = stable_w
     env = runtime.make_env("beta", trial["goal_offset_m"])
     goal = np.asarray(env.meta["regions"]["beta_target"]["center_m"][:2]) - ORIGIN[:2]
     t0 = time.perf_counter()
     best, params = plan_for_goal(libs, goal, models, trial["goal_offset_m"])
     t_plan = time.perf_counter() - t0
     p_ver = verify_job(params, goal, trial["goal_offset_m"], models[best["k"]], n_verify, 7)    # 독립 표본으로 다시
-    r = robot_throw(params, trial["goal_offset_m"], trial["pose_seed"], name, str(OUT / "test"))
+    r = robot_throw(params, trial["goal_offset_m"], trial["pose_seed"], name, str(OUT / ("test_stable" if stable_w else "test")))
     err = None
     if len(r["impacts"]) >= 2:
         err = float(np.linalg.norm(np.asarray(r["impacts"][1]["p"][:2]) - goal))
-    return dict(trial=name, P_library=best["P"], P_mc=best.get("P_mc"), P_verify=p_ver, setting=best["k"], params=params,
+    return dict(trial=name, tilt_deg=best.get("tilt"), P_library=best["P"], P_mc=best.get("P_mc"), P_verify=p_ver, setting=best["k"], params=params,
                 success=r["success"], failures=r["failures"], second_err_m=err, plan_s=t_plan, robot_s=r["wall_s"],
                 impacts=r["impacts"], release=r["release"])
 
@@ -416,7 +437,7 @@ def cmd_test(a):
     trials = runtime.protocol()["trials"]
     t0 = time.perf_counter()
     with ProcessPoolExecutor(a.workers) as pool:
-        futs = {name: pool.submit(test_job, name, t, libs, models, a.verify) for name, t in trials.items()}
+        futs = {name: pool.submit(test_job, name, t, libs, models, a.verify, a.stable) for name, t in trials.items()}
         rows = []
         for name, f in futs.items():
             r = f.result()
@@ -427,7 +448,7 @@ def cmd_test(a):
                   f"{r['failures']}", flush=True)
     k = sum(r["success"] for r in rows)
     print(f"β 확률 계획: {k}/{len(rows)}, 시행당 로봇 롤아웃 1 (+ 공용 보정 {len(cal['rows'])}회)")
-    (OUT / "test.json").write_text(json.dumps(rows, indent=1, default=float), encoding="utf-8")
+    (OUT / ("test_stable.json" if a.stable else "test.json")).write_text(json.dumps(rows, indent=1, default=float), encoding="utf-8")
 
 
 def main():
@@ -437,6 +458,7 @@ def main():
     ap.add_argument("--drops", type=int, default=100)
     ap.add_argument("--verify", type=int, default=50)
     ap.add_argument("--extend", action="store_true", help="calib: 먼 놓는 위치로 보정 던지기 추가")
+    ap.add_argument("--stable", type=float, default=0.0, help="test: 해석식 안정 착지 항 가중치 (기울기 1° 당 감점)")
     a = ap.parse_args()
     if a.stage == "time":
         dr = Dropper(None)

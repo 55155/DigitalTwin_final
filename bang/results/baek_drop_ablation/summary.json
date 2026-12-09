@@ -1,0 +1,1106 @@
+{
+ "full": {
+  "success": 12,
+  "n": 15,
+  "rows": [
+   {
+    "variant": "full",
+    "trial": "goal_only_01",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.66,
+    "P_mc": 0.8,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 73.69794539996656
+   },
+   {
+    "variant": "full",
+    "trial": "goal_only_02",
+    "success": true,
+    "failures": [],
+    "setting": 4,
+    "P_library": 0.95,
+    "P_mc": 0.775,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": 0.05,
+     "open_delay": 0.0
+    },
+    "plan_s": 71.41659139998956
+   },
+   {
+    "variant": "full",
+    "trial": "goal_only_03",
+    "success": true,
+    "failures": [],
+    "setting": 5,
+    "P_library": 0.99,
+    "P_mc": 0.525,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": 0.06999999999999999,
+     "open_delay": 0.0
+    },
+    "plan_s": 68.27401850000024
+   },
+   {
+    "variant": "full",
+    "trial": "goal_only_04",
+    "success": true,
+    "failures": [],
+    "setting": 5,
+    "P_library": 1.0,
+    "P_mc": 0.725,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.18,
+     "release_height": 0.25,
+     "release_x_offset": 0.05,
+     "open_delay": 0.0
+    },
+    "plan_s": 67.45975370000815
+   },
+   {
+    "variant": "full",
+    "trial": "goal_only_05",
+    "success": false,
+    "failures": [
+     "no_basket_landing_after_one_bounce"
+    ],
+    "setting": 1,
+    "P_library": 0.1,
+    "P_mc": 0.4,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 76.52848869998707
+   },
+   {
+    "variant": "full",
+    "trial": "pose_only_01",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.58,
+    "P_mc": 0.7,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 78.13576599996304
+   },
+   {
+    "variant": "full",
+    "trial": "pose_only_02",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.58,
+    "P_mc": 0.7,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 78.31750080001075
+   },
+   {
+    "variant": "full",
+    "trial": "pose_only_03",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.58,
+    "P_mc": 0.7,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 78.64021469996078
+   },
+   {
+    "variant": "full",
+    "trial": "pose_only_04",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.58,
+    "P_mc": 0.7,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 78.60027320001973
+   },
+   {
+    "variant": "full",
+    "trial": "pose_only_05",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.58,
+    "P_mc": 0.7,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 78.70954010001151
+   },
+   {
+    "variant": "full",
+    "trial": "both_01",
+    "success": false,
+    "failures": [
+     "no_basket_landing_after_one_bounce"
+    ],
+    "setting": 1,
+    "P_library": 0.66,
+    "P_mc": 0.8,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 65.1773247999954
+   },
+   {
+    "variant": "full",
+    "trial": "both_02",
+    "success": true,
+    "failures": [],
+    "setting": 4,
+    "P_library": 0.95,
+    "P_mc": 0.775,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": 0.05,
+     "open_delay": 0.0
+    },
+    "plan_s": 63.87753250001697
+   },
+   {
+    "variant": "full",
+    "trial": "both_03",
+    "success": true,
+    "failures": [],
+    "setting": 5,
+    "P_library": 0.99,
+    "P_mc": 0.525,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": 0.06999999999999999,
+     "open_delay": 0.0
+    },
+    "plan_s": 60.990645200014114
+   },
+   {
+    "variant": "full",
+    "trial": "both_04",
+    "success": true,
+    "failures": [],
+    "setting": 5,
+    "P_library": 1.0,
+    "P_mc": 0.725,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.18,
+     "release_height": 0.25,
+     "release_x_offset": 0.05,
+     "open_delay": 0.0
+    },
+    "plan_s": 60.63582570001017
+   },
+   {
+    "variant": "full",
+    "trial": "both_05",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 1,
+    "P_library": 0.1,
+    "P_mc": 0.4,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 66.37020639999537
+   }
+  ]
+ },
+ "no_release": {
+  "success": 0,
+  "n": 15,
+  "rows": [
+   {
+    "variant": "no_release",
+    "trial": "goal_only_01",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.84,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": -0.009999999999999995,
+     "open_delay": 0.0
+    },
+    "plan_s": 72.78938329999801
+   },
+   {
+    "variant": "no_release",
+    "trial": "goal_only_02",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.84,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.19,
+     "release_height": 0.25,
+     "release_x_offset": -0.009999999999999995,
+     "open_delay": 0.0
+    },
+    "plan_s": 73.03285519999918
+   },
+   {
+    "variant": "no_release",
+    "trial": "goal_only_03",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.84,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.18,
+     "release_height": 0.25,
+     "release_x_offset": -0.009999999999999995,
+     "open_delay": 0.0
+    },
+    "plan_s": 72.13908450002782
+   },
+   {
+    "variant": "no_release",
+    "trial": "goal_only_04",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.84,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.16999999999999998,
+     "release_height": 0.25,
+     "release_x_offset": -0.009999999999999995,
+     "open_delay": 0.0
+    },
+    "plan_s": 68.34894619998522
+   },
+   {
+    "variant": "no_release",
+    "trial": "goal_only_05",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 2,
+    "P_library": 0.67,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.0,
+     "open_delay": 0.0
+    },
+    "plan_s": 81.57156299997587
+   },
+   {
+    "variant": "no_release",
+    "trial": "pose_only_01",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.72,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": -0.009999999999999995,
+     "open_delay": 0.0
+    },
+    "plan_s": 74.27172640000936
+   },
+   {
+    "variant": "no_release",
+    "trial": "pose_only_02",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.72,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": -0.009999999999999995,
+     "open_delay": 0.0
+    },
+    "plan_s": 74.45377709995955
+   },
+   {
+    "variant": "no_release",
+    "trial": "pose_only_03",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.72,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": -0.009999999999999995,
+     "open_delay": 0.0
+    },
+    "plan_s": 74.3418837999925
+   },
+   {
+    "variant": "no_release",
+    "trial": "pose_only_04",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.72,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": -0.009999999999999995,
+     "open_delay": 0.0
+    },
+    "plan_s": 73.279764899984
+   },
+   {
+    "variant": "no_release",
+    "trial": "pose_only_05",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.72,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": -0.009999999999999995,
+     "open_delay": 0.0
+    },
+    "plan_s": 74.45690950000426
+   },
+   {
+    "variant": "no_release",
+    "trial": "both_01",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.84,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": -0.009999999999999995,
+     "open_delay": 0.0
+    },
+    "plan_s": 65.32390459999442
+   },
+   {
+    "variant": "no_release",
+    "trial": "both_02",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.84,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.19,
+     "release_height": 0.25,
+     "release_x_offset": -0.009999999999999995,
+     "open_delay": 0.0
+    },
+    "plan_s": 65.61520350002684
+   },
+   {
+    "variant": "no_release",
+    "trial": "both_03",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.84,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.18,
+     "release_height": 0.25,
+     "release_x_offset": -0.009999999999999995,
+     "open_delay": 0.0
+    },
+    "plan_s": 64.50175350002246
+   },
+   {
+    "variant": "no_release",
+    "trial": "both_04",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.84,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.16999999999999998,
+     "release_height": 0.25,
+     "release_x_offset": -0.009999999999999995,
+     "open_delay": 0.0
+    },
+    "plan_s": 62.20859699998982
+   },
+   {
+    "variant": "no_release",
+    "trial": "both_05",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 2,
+    "P_library": 0.67,
+    "P_mc": 0.0,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.0,
+     "open_delay": 0.0
+    },
+    "plan_s": 71.21845119999489
+   }
+  ]
+ },
+ "mean_delta": {
+  "success": 9,
+  "n": 15,
+  "rows": [
+   {
+    "variant": "mean_delta",
+    "trial": "goal_only_01",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.66,
+    "P_mc": 0.8,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 74.02633650001371
+   },
+   {
+    "variant": "mean_delta",
+    "trial": "goal_only_02",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.61,
+    "P_mc": 0.9,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.18,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 79.79118989995914
+   },
+   {
+    "variant": "mean_delta",
+    "trial": "goal_only_03",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 2,
+    "P_library": 0.82,
+    "P_mc": 0.425,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 110.93598100001691
+   },
+   {
+    "variant": "mean_delta",
+    "trial": "goal_only_04",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.74,
+    "P_mc": 0.575,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 83.38087970000925
+   },
+   {
+    "variant": "mean_delta",
+    "trial": "goal_only_05",
+    "success": false,
+    "failures": [
+     "no_basket_landing_after_one_bounce"
+    ],
+    "setting": 1,
+    "P_library": 0.1,
+    "P_mc": 0.4,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 79.08176779997302
+   },
+   {
+    "variant": "mean_delta",
+    "trial": "pose_only_01",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.58,
+    "P_mc": 0.7,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 78.45767630002229
+   },
+   {
+    "variant": "mean_delta",
+    "trial": "pose_only_02",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.58,
+    "P_mc": 0.7,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 78.77279189997353
+   },
+   {
+    "variant": "mean_delta",
+    "trial": "pose_only_03",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.58,
+    "P_mc": 0.7,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 79.03096489998279
+   },
+   {
+    "variant": "mean_delta",
+    "trial": "pose_only_04",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.58,
+    "P_mc": 0.7,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 79.01360220002243
+   },
+   {
+    "variant": "mean_delta",
+    "trial": "pose_only_05",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.58,
+    "P_mc": 0.7,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 78.98425969999516
+   },
+   {
+    "variant": "mean_delta",
+    "trial": "both_01",
+    "success": false,
+    "failures": [
+     "no_basket_landing_after_one_bounce"
+    ],
+    "setting": 1,
+    "P_library": 0.66,
+    "P_mc": 0.8,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 65.72458550002193
+   },
+   {
+    "variant": "mean_delta",
+    "trial": "both_02",
+    "success": true,
+    "failures": [],
+    "setting": 1,
+    "P_library": 0.61,
+    "P_mc": 0.9,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.18,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 70.56798960000742
+   },
+   {
+    "variant": "mean_delta",
+    "trial": "both_03",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 2,
+    "P_library": 0.82,
+    "P_mc": 0.425,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 95.22424010001123
+   },
+   {
+    "variant": "mean_delta",
+    "trial": "both_04",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 1,
+    "P_library": 0.74,
+    "P_mc": 0.575,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 72.76355909998529
+   },
+   {
+    "variant": "mean_delta",
+    "trial": "both_05",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 1,
+    "P_library": 0.1,
+    "P_mc": 0.4,
+    "params": {
+     "speed": 0.65,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 71.07048240001313
+   }
+  ]
+ },
+ "no_verify": {
+  "success": 9,
+  "n": 15,
+  "rows": [
+   {
+    "variant": "no_verify",
+    "trial": "goal_only_01",
+    "success": true,
+    "failures": [],
+    "setting": 2,
+    "P_library": 0.8,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 25.68877390003763
+   },
+   {
+    "variant": "no_verify",
+    "trial": "goal_only_02",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.99,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": 0.03,
+     "open_delay": 0.0
+    },
+    "plan_s": 26.878218900004867
+   },
+   {
+    "variant": "no_verify",
+    "trial": "goal_only_03",
+    "success": true,
+    "failures": [],
+    "setting": 5,
+    "P_library": 1.0,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": 0.03,
+     "open_delay": 0.0
+    },
+    "plan_s": 26.767517300031614
+   },
+   {
+    "variant": "no_verify",
+    "trial": "goal_only_04",
+    "success": true,
+    "failures": [],
+    "setting": 5,
+    "P_library": 1.0,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.18,
+     "release_height": 0.25,
+     "release_x_offset": 0.03,
+     "open_delay": 0.0
+    },
+    "plan_s": 26.415411299967673
+   },
+   {
+    "variant": "no_verify",
+    "trial": "goal_only_05",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 2,
+    "P_library": 0.42,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 25.930808799981605
+   },
+   {
+    "variant": "no_verify",
+    "trial": "pose_only_01",
+    "success": true,
+    "failures": [],
+    "setting": 2,
+    "P_library": 0.77,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 25.98734529997455
+   },
+   {
+    "variant": "no_verify",
+    "trial": "pose_only_02",
+    "success": true,
+    "failures": [],
+    "setting": 2,
+    "P_library": 0.77,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 25.65098089998355
+   },
+   {
+    "variant": "no_verify",
+    "trial": "pose_only_03",
+    "success": true,
+    "failures": [],
+    "setting": 2,
+    "P_library": 0.77,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 25.55703899997752
+   },
+   {
+    "variant": "no_verify",
+    "trial": "pose_only_04",
+    "success": true,
+    "failures": [],
+    "setting": 2,
+    "P_library": 0.77,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 26.294382699998096
+   },
+   {
+    "variant": "no_verify",
+    "trial": "pose_only_05",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 2,
+    "P_library": 0.77,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 25.54642630001763
+   },
+   {
+    "variant": "no_verify",
+    "trial": "both_01",
+    "success": true,
+    "failures": [],
+    "setting": 2,
+    "P_library": 0.8,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 20.402540499984752
+   },
+   {
+    "variant": "no_verify",
+    "trial": "both_02",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 0.99,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": 0.03,
+     "open_delay": 0.0
+    },
+    "plan_s": 20.52202740003122
+   },
+   {
+    "variant": "no_verify",
+    "trial": "both_03",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 5,
+    "P_library": 1.0,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.25,
+     "release_x_offset": 0.03,
+     "open_delay": 0.0
+    },
+    "plan_s": 20.458509799966123
+   },
+   {
+    "variant": "no_verify",
+    "trial": "both_04",
+    "success": true,
+    "failures": [],
+    "setting": 5,
+    "P_library": 1.0,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.18,
+     "release_height": 0.25,
+     "release_x_offset": 0.03,
+     "open_delay": 0.0
+    },
+    "plan_s": 20.373985000012908
+   },
+   {
+    "variant": "no_verify",
+    "trial": "both_05",
+    "success": false,
+    "failures": [
+     "second_impact_not_basket_after_beige"
+    ],
+    "setting": 2,
+    "P_library": 0.42,
+    "P_mc": null,
+    "params": {
+     "speed": 0.85,
+     "release_y": 0.2,
+     "release_height": 0.35,
+     "release_x_offset": 0.08,
+     "open_delay": 0.0
+    },
+    "plan_s": 19.949060799961444
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "act": [
+  {
+   "run": "act-n10",
+   "demos": 18,
+   "block": 10,
+   "ball": 7
+  },
+  {
+   "run": "act-n25",
+   "demos": 33,
+   "block": 10,
+   "ball": 9
+  },
+  {
+   "run": "act-n50",
+   "demos": 58,
+   "block": 10,
+   "ball": 9
+  },
+  {
+   "run": "act-v2",
+   "demos": 224,
+   "block": 10,
+   "ball": 10
+  }
+ ],
+ "ours": {
+  "block": {
+   "success": 10,
+   "n": 10,
+   "calib": 60
+  },
+  "ball": {
+   "success": 9,
+   "n": 10,
+   "calib": 72
+  }
+ }
+}

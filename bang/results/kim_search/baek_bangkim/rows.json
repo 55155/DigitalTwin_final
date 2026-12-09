@@ -1,0 +1,588 @@
+[
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "both_04",
+  "group": "both",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.005049385339227866,
+  "rollouts": 13,
+  "planning_wall_s": 247.09400000004098,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.24394661809265475,
+   "stroke": 0.1482031034347262,
+   "acceleration": 4.0,
+   "heading": -0.09921627222069594,
+   "height": 0.0246193446288313
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "both_04",
+  "group": "both",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.014426940131113314,
+  "rollouts": 24,
+  "planning_wall_s": 439.21899999998277,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.7067233718753329,
+   "stroke": 0.005061714750631895,
+   "acceleration": 4.0,
+   "heading": -0.09456083626671871,
+   "height": 0.026660412007746364
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "both_01",
+  "group": "both",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.01673561255824416,
+  "rollouts": 24,
+  "planning_wall_s": 445.39000000001397,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.8333333333333333,
+   "stroke": 0.0,
+   "acceleration": 4.0,
+   "heading": 0.0,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "both_02",
+  "group": "both",
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.053817083195650796,
+  "rollouts": 24,
+  "planning_wall_s": 446.40600000001723,
+  "predicted_success": false,
+  "parameters": {
+   "speed": 0.8318115860045945,
+   "stroke": 0.011232801109054693,
+   "acceleration": 4.0,
+   "heading": 0.13269022429750224,
+   "height": 0.0269650557379806
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "both_03",
+  "group": "both",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.031813925040561804,
+  "rollouts": 24,
+  "planning_wall_s": 451.875,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.43863164966188184,
+   "stroke": 0.12713692810687913,
+   "acceleration": 4.0,
+   "heading": 0.2,
+   "height": 0.025941067129768212
+  }
+ },
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "both_02",
+  "group": "both",
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.03758382601799446,
+  "rollouts": 24,
+  "planning_wall_s": 452.4679999999935,
+  "predicted_success": false,
+  "parameters": {
+   "speed": 0.6884859773295275,
+   "stroke": 0.05242411494407586,
+   "acceleration": 3.177699836817009,
+   "heading": 0.1123479949689751,
+   "height": 0.025301223534692857
+  }
+ },
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "both_03",
+  "group": "both",
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.03495148104543395,
+  "rollouts": 24,
+  "planning_wall_s": 453.1720000000205,
+  "predicted_success": false,
+  "parameters": {
+   "speed": 0.4878763316273319,
+   "stroke": 0.12074157245966102,
+   "acceleration": 3.947134410514662,
+   "heading": 0.2,
+   "height": 0.026163748886685517
+  }
+ },
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "both_05",
+  "group": "both",
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.07955531633096496,
+  "rollouts": 24,
+  "planning_wall_s": 454.25,
+  "predicted_success": false,
+  "parameters": {
+   "speed": 1.0,
+   "stroke": 0.1470905739376326,
+   "acceleration": 3.5428307829584256,
+   "heading": 0.2,
+   "height": 0.032662364343925825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "both_01",
+  "group": "both",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.002454324743092561,
+  "rollouts": 24,
+  "planning_wall_s": 456.51499999995576,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.4517004808707663,
+   "stroke": 0.15084504912898414,
+   "acceleration": 4.0,
+   "heading": -0.05213253035280299,
+   "height": 0.027116079244232323
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "both_05",
+  "group": "both",
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.10089612748888148,
+  "rollouts": 24,
+  "planning_wall_s": 457.5929999999935,
+  "predicted_success": false,
+  "parameters": {
+   "speed": 0.9526544882237954,
+   "stroke": 0.11479189600734652,
+   "acceleration": 4.0,
+   "heading": 0.09002283655886806,
+   "height": 0.03415541081596287
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "goal_only_01",
+  "group": "goal_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.015053907980651192,
+  "rollouts": 24,
+  "planning_wall_s": 436.0320000000065,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.8579077168184691,
+   "stroke": 0.0,
+   "acceleration": 4.0,
+   "heading": -0.08985536920456409,
+   "height": 0.026222408002174777
+  }
+ },
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "goal_only_03",
+  "group": "goal_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.009645446912132294,
+  "rollouts": 13,
+  "planning_wall_s": 239.0,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.5977763063416148,
+   "stroke": 0.0818070536628166,
+   "acceleration": 3.4112993647070273,
+   "heading": 0.07480089462138463,
+   "height": 0.026125128780909626
+  }
+ },
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "goal_only_04",
+  "group": "goal_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.003010257730446923,
+  "rollouts": 13,
+  "planning_wall_s": 239.125,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.24394661809265475,
+   "stroke": 0.1482031034347262,
+   "acceleration": 4.0,
+   "heading": -0.09921627222069594,
+   "height": 0.0246193446288313
+  }
+ },
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "goal_only_05",
+  "group": "goal_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.007336223134701385,
+  "rollouts": 14,
+  "planning_wall_s": 255.875,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.9796886315140212,
+   "stroke": 0.0,
+   "acceleration": 3.6371343671156215,
+   "heading": -0.020518735196217205,
+   "height": 0.02553847845465716
+  }
+ },
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "goal_only_01",
+  "group": "goal_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.005394766484739342,
+  "rollouts": 15,
+  "planning_wall_s": 275.34399999998277,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.4517004808707663,
+   "stroke": 0.15084504912898414,
+   "acceleration": 4.0,
+   "heading": -0.05213253035280299,
+   "height": 0.027116079244232323
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "goal_only_05",
+  "group": "goal_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.010459024784474932,
+  "rollouts": 15,
+  "planning_wall_s": 273.125,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.6666666666666667,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.01999999999999999,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "goal_only_02",
+  "group": "goal_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.013153473240490335,
+  "rollouts": 24,
+  "planning_wall_s": 437.0320000000065,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.8333333333333333,
+   "stroke": 0.0,
+   "acceleration": 4.0,
+   "heading": 0.0,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "goal_only_04",
+  "group": "goal_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.0131027079509742,
+  "rollouts": 24,
+  "planning_wall_s": 437.86000000004424,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.5230472417769327,
+   "stroke": 0.08118989571151297,
+   "acceleration": 4.0,
+   "heading": -0.10725260743029054,
+   "height": 0.028159388987855256
+  }
+ },
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "goal_only_02",
+  "group": "goal_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.013890158056313844,
+  "rollouts": 24,
+  "planning_wall_s": 445.4220000000205,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.5666666666666667,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.01999999999999999,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "goal_only_03",
+  "group": "goal_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.00777798325252075,
+  "rollouts": 24,
+  "planning_wall_s": 444.0470000000205,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.5333333333333333,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.06,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "pose_only_01",
+  "group": "pose_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.008378013286947004,
+  "rollouts": 24,
+  "planning_wall_s": 443.31300000002375,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.6000000000000001,
+   "stroke": 0.1,
+   "acceleration": 4.0,
+   "heading": 0.04000000000000001,
+   "height": 0.02825
+  }
+ },
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "pose_only_01",
+  "group": "pose_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.019385780301968764,
+  "rollouts": 24,
+  "planning_wall_s": 444.5320000000065,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.6699338433624465,
+   "stroke": 0.08401422161910896,
+   "acceleration": 4.0,
+   "heading": 0.01642125740919604,
+   "height": 0.026051293691471415
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "pose_only_02",
+  "group": "pose_only",
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.06354993266903691,
+  "rollouts": 24,
+  "planning_wall_s": 444.0,
+  "predicted_success": false,
+  "parameters": {
+   "speed": 0.6852188006337477,
+   "stroke": 0.06840989332496691,
+   "acceleration": 2.785692878834581,
+   "heading": 0.1559267375597791,
+   "height": 0.027499929843221443
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "pose_only_03",
+  "group": "pose_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.013375437603752162,
+  "rollouts": 24,
+  "planning_wall_s": 437.85899999999674,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.6366005100291133,
+   "stroke": 0.08401422161910896,
+   "acceleration": 4.0,
+   "heading": 0.01642125740919604,
+   "height": 0.026051293691471415
+  }
+ },
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "pose_only_02",
+  "group": "pose_only",
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.05501711240480543,
+  "rollouts": 24,
+  "planning_wall_s": 444.76600000000326,
+  "predicted_success": false,
+  "parameters": {
+   "speed": 0.7388635024530598,
+   "stroke": 0.08444899935707453,
+   "acceleration": 3.1485585117189596,
+   "heading": 0.1418846364892776,
+   "height": 0.02862186339631065
+  }
+ },
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "pose_only_03",
+  "group": "pose_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.013625190162744482,
+  "rollouts": 24,
+  "planning_wall_s": 440.295999999973,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.6832314374099749,
+   "stroke": 0.1112328011090547,
+   "acceleration": 4.0,
+   "heading": -0.027309775702497763,
+   "height": 0.02952637758583863
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "pose_only_04",
+  "group": "pose_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.015365444150578429,
+  "rollouts": 24,
+  "planning_wall_s": 414.4530000000377,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.6949014034902706,
+   "stroke": 0.07492460215057324,
+   "acceleration": 4.0,
+   "heading": 0.015394504218054855,
+   "height": 0.026184760608155302
+  }
+ },
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "pose_only_04",
+  "group": "pose_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.013110541594708272,
+  "rollouts": 24,
+  "planning_wall_s": 418.25,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.43578913223864957,
+   "stroke": 0.15724040477620224,
+   "acceleration": 4.0,
+   "heading": 0.026342824026318393,
+   "height": 0.026893397487315018
+  }
+ },
+ {
+  "case": "alpha_10",
+  "method": "BANGKIM",
+  "trial": "pose_only_05",
+  "group": "pose_only",
+  "success": false,
+  "failures": [
+   "box_outside_goal"
+  ],
+  "center_error_m": 0.06318426079500229,
+  "rollouts": 24,
+  "planning_wall_s": 421.53100000001723,
+  "predicted_success": false,
+  "parameters": {
+   "speed": 0.6866227903789445,
+   "stroke": 0.2172276865376913,
+   "acceleration": 3.516840667583956,
+   "heading": 0.2,
+   "height": 0.03313801574351689
+  }
+ },
+ {
+  "case": "alpha_0",
+  "method": "BANGKIM",
+  "trial": "pose_only_05",
+  "group": "pose_only",
+  "success": true,
+  "failures": [],
+  "center_error_m": 0.024271135725592138,
+  "rollouts": 24,
+  "planning_wall_s": 425.68700000003446,
+  "predicted_success": true,
+  "parameters": {
+   "speed": 0.7346724346347075,
+   "stroke": 0.2049372876356783,
+   "acceleration": 3.988770471992314,
+   "heading": 0.2,
+   "height": 0.03471203078543962
+  }
+ }
+]

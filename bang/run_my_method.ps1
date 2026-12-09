@@ -48,6 +48,7 @@ if ($Target -in "kim", "all") {
 if ($Target -in "baek", "all") {
     Need "kim_cross/external/baek_abc_cem/src" "백승렬 원본 프로젝트를 영문 경로에 복사해 주세요"
     Push-Location "$root/kim_cross"
+    $env:BAEK_DT = "0"                                                # 원본 25 µs (발표 결과와 같은 조건; 비우면 baek_dt.py 기본 200 µs)
     # 상자 밀기 α (경사 0°·10°): 놓는 상태 보정 → 물체만 미끄럼 분포 → 시험 15회 × 2
     python baek_slide.py calib --workers $Workers
     python baek_slide.py calib --extend --workers $Workers           # 놓는 위치를 넓혀 보정 추가 (원래 결과와 같은 64회)
@@ -63,5 +64,6 @@ if ($Target -in "baek", "all") {
         Copy-Item "runs/$t/*.json" "$root/results/$t/" -Force
     }
     python -c "import json; d=json.load(open('runs/baek_drop/test.json',encoding='utf-8')); s=json.load(open('runs/baek_slide/test.json',encoding='utf-8')); print('baek cylinder beta', sum(r['success'] for r in d), '/', len(d)); [print('baek box', c, sum(r['success'] for r in s if r['case']==c), '/', sum(r['case']==c for r in s)) for c in ('alpha_0','alpha_10')]"
+    Remove-Item Env:BAEK_DT
     Pop-Location
 }
